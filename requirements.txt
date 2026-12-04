@@ -1,0 +1,6 @@
+google-cloud-bigquery
+db-dtypes
+pyarrow
+google-auth-oauthlib
+pandas
+matplotlib
